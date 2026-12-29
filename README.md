@@ -12,7 +12,9 @@ Most of my initial knowledge is gained through self study and then improved in c
 
 [![Monthly commits from January through December 29, 2026. December led with 5,443 commits.](./git-2026.svg)](https://ostojicstefan.com/en/git-2026)
 
-[Explore the daily heatmap, project breakdown and full stats →](https://ostojicstefan.com/en/git-2026)
+**[See my full Git history for 2026 on my website →](https://ostojicstefan.com/en/git-2026)**
+
+GitHub’s contribution graph may still be missing some of my commits. I used several email addresses, and one may not have been linked to my account at the time. My website counts local commits across those addresses, including private projects and work on other branches.
 
 <details>
 <summary>What I counted</summary>
