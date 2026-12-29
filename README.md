@@ -6,6 +6,34 @@
 At the moment of writing this I have about 2y of professional Web dev experience with Vuejs on a big ecoomerce store with over 270+ shops and 6k+ employees!
 Most of my initial knowledge is gained through self study and then improved in college and at work 😎
 
+## My year in Git · 2026
+
+**11,162 commits** across **34 repositories** on **300 active days**. My longest streak started September 24 and reached **97 days** on December 29, even excluding my notes repository.
+
+[![Monthly commits from January through December 29, 2026. December led with 5,443 commits.](./git-2026.svg)](https://ostojicstefan.com/en/git-2026)
+
+[Explore the daily heatmap, project breakdown and full stats →](https://ostojicstefan.com/en/git-2026)
+
+<details>
+<summary>What I counted</summary>
+
+I counted unique commits in my local Git history from January 1 through December 29, including private projects, AI-assisted work and automated backups. GitHub’s contribution graph uses different rules.
+
+| Metric | Total |
+| --- | ---: |
+| Commits excluding Obsidian | 10,189 |
+| Non-merge commits | 9,993 |
+| Merge commits | 1,169 |
+| Lines added | 19,233,780 |
+| Lines removed | 12,206,177 |
+| File changes | 196,326 |
+| Busiest day | Dec 25 · 849 commits |
+| Busiest week | Dec 21–27 · 3,459 commits |
+
+Line counts include generated files and exclude merge diffs.
+
+</details>
+
 # 💻 Tech Stack:
 
 ### MAIN Techstack
@@ -42,9 +70,6 @@ Good old git serves me well, rebases and mr conflicts can't hurt me anymore 😢
 ### Other Stuff I at least touched once
 Git, Docker, GCP, Restfull API's, MySQL Workbench, Bootstrap, DaisyUI, CSS(and SCSS), TailwindCSS , Object Oriented Programming, HTML, Server Management/Configuration(Windows Server, Ubuntu on GCP, Digital Ocean, Oracle Cloud), Digital Ocean, Oracle Cloud, NodeJs, Nginx, JWT, RaspberryPI, Arduino, Chrome Extensions Manifest V3, Linux, Ubuntu, Alpine, Windows, Supabase, TDD, Regex, CRUD, Figma, Swagger, Markdown, ABAP, Stripe (for payments)
 
-DISCLAIMER: for presentation purposes most of my git repos are private
-
-quadruple these stats and you got my work git included:
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=OSZII&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=OSZII&theme=dark&hide_border=false)<br/>
